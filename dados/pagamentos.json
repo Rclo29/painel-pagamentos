@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-02",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -16813,7 +16813,322 @@
       "valor": 33825,
       "pagamento": "2026OB0017806",
       "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA AGROEXTRATIVISTA MISTA DOS PRODUTORES DO MUNICIPIO DE GUAJARA",
+      "empenho": "2026NE0007285",
+      "valor": 16522.54,
+      "pagamento": "2026OB0018188",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA AGROEXTRATIVISTA MISTA DOS PRODUTORES DO MUNICIPIO DE GUAJARA",
+      "empenho": "2026NE0007286",
+      "valor": 10880.04,
+      "pagamento": "2026OB0018189",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DE PRODUCAO DA AGRICULTURA FAMILIAR DO JATUA - COMUNIDADE CAJUCARA-AM COOPAFJA",
+      "empenho": "2026NE0006361",
+      "valor": 10803.48,
+      "pagamento": "2026OB0018190",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "SONIA ALDACI DE LIMA FERREIRA",
+      "empenho": "2026NE0007180",
+      "valor": 7381.31,
+      "pagamento": "2026OB0018191",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS AGRICULTORES FAMILIARES DO RAMAL DO CRISPINHO - AGRIFARC",
+      "empenho": "2026NE0006094",
+      "valor": 10022.38,
+      "pagamento": "2026OB0018157",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS AGRICULTORES FAMILIARES DO RAMAL DO CRISPINHO - AGRIFARC",
+      "empenho": "2026NE0006095",
+      "valor": 6418.21,
+      "pagamento": "2026OB0018158",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0005344",
+      "valor": 4458.18,
+      "pagamento": "2026OB0018159",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "OSVALDO PEREIRA LOPES",
+      "empenho": "2026NE0007170",
+      "valor": 3477.57,
+      "pagamento": "2026OB0018160",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE DESENVOLVIMENTO RURAL DOS PRODUTORES DA COMUNIDADE SAO LAZARO",
+      "empenho": "2026NE0006011",
+      "valor": 3304.14,
+      "pagamento": "2026OB0018161",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE DESENVOLVIMENTO RURAL DOS PRODUTORES DA COMUNIDADE SAO LAZARO",
+      "empenho": "2026NE0006012",
+      "valor": 2087.11,
+      "pagamento": "2026OB0018162",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "FRANCISCA COELHO DE FREITAS",
+      "empenho": "2026NE0006075",
+      "valor": 919.01,
+      "pagamento": "2026OB0018163",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "FRANCISCA COELHO DE FREITAS",
+      "empenho": "2026NE0006076",
+      "valor": 557.16,
+      "pagamento": "2026OB0018164",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0005338",
+      "valor": 4899.3,
+      "pagamento": "2026OB0018165",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "EDMILSON CARDOSO CARVALHO",
+      "empenho": "2026NE0004303",
+      "valor": 754.41,
+      "pagamento": "2026OB0018166",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "EDMILSON CARDOSO CARVALHO",
+      "empenho": "2026NE0004304",
+      "valor": 456.38,
+      "pagamento": "2026OB0018167",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "CLAUDIO PINTO DOS REIS",
+      "empenho": "2026NE0004936",
+      "valor": 1517.08,
+      "pagamento": "2026OB0018168",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "MARIA JOSE BATISTA DA SILVA",
+      "empenho": "2026NE0005467",
+      "valor": 491.35,
+      "pagamento": "2026OB0018169",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "CLAUDIO PINTO DOS REIS",
+      "empenho": "2026NE0004935",
+      "valor": 2641.03,
+      "pagamento": "2026OB0018170",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "MARIA JOSE BATISTA DA SILVA",
+      "empenho": "2026NE0005466",
+      "valor": 915.88,
+      "pagamento": "2026OB0018171",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "LUCAS ALVES BASTOS",
+      "empenho": "2026NE0007174",
+      "valor": 8720.27,
+      "pagamento": "2026OB0018172",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "DALLYANE MARKS SILVA E SILVA",
+      "empenho": "2026NE0006494",
+      "valor": 5928.82,
+      "pagamento": "2026OB0018173",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "DALLYANE MARKS SILVA E SILVA",
+      "empenho": "2026NE0006496",
+      "valor": 4336.08,
+      "pagamento": "2026OB0018174",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "LOREN FREITAS DO NASCIMENTO",
+      "empenho": "2026NE0004682",
+      "valor": 510.38,
+      "pagamento": "2026OB0018175",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "LOREN FREITAS DO NASCIMENTO",
+      "empenho": "2026NE0004683",
+      "valor": 253.36,
+      "pagamento": "2026OB0018176",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇÃO DE PESCADORES E AGRICULTORES DA COMUNIDADE ALTAMIRA - APEACA",
+      "empenho": "2026NE0006337",
+      "valor": 8149.65,
+      "pagamento": "2026OB0018177",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇÃO DE PESCADORES E AGRICULTORES DA COMUNIDADE ALTAMIRA - APEACA",
+      "empenho": "2026NE0006338",
+      "valor": 29962.54,
+      "pagamento": "2026OB0018178",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇÃO DE PESCADORES E AGRICULTORES DA COMUNIDADE ALTAMIRA - APEACA",
+      "empenho": "2026NE0006339",
+      "valor": 19664.77,
+      "pagamento": "2026OB0018179",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇÃO DE PESCADORES E AGRICULTORES DA COMUNIDADE ALTAMIRA - APEACA",
+      "empenho": "2026NE0006336",
+      "valor": 12685.85,
+      "pagamento": "2026OB0018180",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO COMUNITARIA RURAL BOA VIDA - ACRBV",
+      "empenho": "2026NE0005348",
+      "valor": 300128.28,
+      "pagamento": "2026OB0018181",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO COMUNITARIA RURAL BOA VIDA - ACRBV",
+      "empenho": "2026NE0005348",
+      "valor": 300212.03,
+      "pagamento": "2026OB0018182",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS AGROPECUARISTAS DE ITAMARATI - AGROPEC",
+      "empenho": "2026NE0006431",
+      "valor": 2479.78,
+      "pagamento": "2026OB0018183",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO RURAL AGROEXTRATIVISTA DO PARANA DO MUNDURUCUS-AGROMUN",
+      "empenho": "2026NE0006377",
+      "valor": 157.32,
+      "pagamento": "2026OB0018184",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "LUCIANE PINTO DOS REIS",
+      "empenho": "2026NE0005687",
+      "valor": 648.4,
+      "pagamento": "2026OB0018185",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "LUCIANE PINTO DOS REIS",
+      "empenho": "2026NE0005686",
+      "valor": 1336.06,
+      "pagamento": "2026OB0018186",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO COMUNITARIA RURAL BOA VIDA - ACRBV",
+      "empenho": "2026NE0005347",
+      "valor": 300215.49,
+      "pagamento": "2026OB0018187",
+      "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-02T01:01:54.824Z"
+  "sincronizado_em": "2026-12-03T01:05:10.138Z"
 }
