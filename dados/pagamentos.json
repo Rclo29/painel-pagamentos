@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02",
+  "atualizado_em": "2026-12-03",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -17128,7 +17128,3391 @@
       "valor": 300215.49,
       "pagamento": "2026OB0018187",
       "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ARQUIDIOCESE DE MANAUS",
+      "empenho": "2026NE0006590",
+      "valor": 34676.43,
+      "pagamento": "2026OB0018371",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ARQUIDIOCESE DE MANAUS",
+      "empenho": "2026NE0006590",
+      "valor": 34676.43,
+      "pagamento": "2026OB0018373",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ARQUIDIOCESE DE MANAUS",
+      "empenho": "2026NE0006590",
+      "valor": 34676.43,
+      "pagamento": "2026OB0018374",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ARQUIDIOCESE DE MANAUS",
+      "empenho": "2026NE0002071",
+      "valor": 22712.82,
+      "pagamento": "2026OB0018401",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ARQUIDIOCESE DE MANAUS",
+      "empenho": "2026NE0006590",
+      "valor": 34676.43,
+      "pagamento": "2026OB0018402",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-01",
+      "orgao": "SEDUC",
+      "credor": "ARQUIDIOCESE DE MANAUS",
+      "empenho": "2026NE0002236",
+      "valor": 42734.07,
+      "pagamento": "2026OB0018404",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "T N NETO LTDA",
+      "empenho": "2026NE0004266",
+      "valor": 730746.28,
+      "pagamento": "2026OB0018218",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "T N NETO LTDA",
+      "empenho": "2026NE0005642",
+      "valor": 728137.23,
+      "pagamento": "2026OB0018219",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "T N NETO LTDA",
+      "empenho": "2026NE0004266",
+      "valor": 6397.45,
+      "pagamento": "2026OB0018220",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "T N NETO LTDA",
+      "empenho": "2026NE0004266",
+      "valor": 2744.35,
+      "pagamento": "2026OB0018221",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "TELTEX TECNOLOGIA S.A. - EM RECUPERACAO JUDICIAL",
+      "empenho": "2026NE0004132",
+      "valor": 129948,
+      "pagamento": "2026OB0018222",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "TELTEX TECNOLOGIA S.A. - EM RECUPERACAO JUDICIAL",
+      "empenho": "2026NE0004132",
+      "valor": 221349.52,
+      "pagamento": "2026OB0018223",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "TELTEX TECNOLOGIA S.A. - EM RECUPERACAO JUDICIAL",
+      "empenho": "2026NE0004190",
+      "valor": 221349.52,
+      "pagamento": "2026OB0018224",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "TELTEX TECNOLOGIA S.A. - EM RECUPERACAO JUDICIAL",
+      "empenho": "2026NE0004190",
+      "valor": 1607126,
+      "pagamento": "2026OB0018225",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "FUNDACAO MATIAS MACHLINE",
+      "empenho": "2026NE0005391",
+      "valor": 685818.14,
+      "pagamento": "2026OB0018226",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ALPHA CLEAN CONSTRUCOES E MANUTENCAO LTDA",
+      "empenho": "2026NE0004150",
+      "valor": 838993.09,
+      "pagamento": "2026OB0018227",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ALPHA CLEAN CONSTRUCOES E MANUTENCAO LTDA",
+      "empenho": "2026NE0004153",
+      "valor": 838993.09,
+      "pagamento": "2026OB0018228",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SELF BRASIL SOLUCOES LTDA",
+      "empenho": "2026NE0002820",
+      "valor": 95849.76,
+      "pagamento": "2026OB0018229",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "AX2 DO BRASIL LTDA",
+      "empenho": "2026NE0004155",
+      "valor": 1194012.61,
+      "pagamento": "2026OB0018230",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0004232",
+      "valor": 637121.78,
+      "pagamento": "2026OB0018231",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0004232",
+      "valor": 637121.78,
+      "pagamento": "2026OB0018232",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005445",
+      "valor": 335121.55,
+      "pagamento": "2026OB0018233",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005446",
+      "valor": 173078.97,
+      "pagamento": "2026OB0018234",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005115",
+      "valor": 308223.24,
+      "pagamento": "2026OB0018235",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005116",
+      "valor": 159214.97,
+      "pagamento": "2026OB0018236",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005446",
+      "valor": 342487.22,
+      "pagamento": "2026OB0018237",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "L.S. INFORMATICA E TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005445",
+      "valor": 682071.49,
+      "pagamento": "2026OB0018238",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "OZONIO TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005157",
+      "valor": 178596,
+      "pagamento": "2026OB0018239",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "OZONIO TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005157",
+      "valor": 682633.6,
+      "pagamento": "2026OB0018240",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "OZONIO TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005157",
+      "valor": 306680,
+      "pagamento": "2026OB0018241",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "OZONIO TELECOMUNICACOES LTDA",
+      "empenho": "2026NE0005157",
+      "valor": 40990.49,
+      "pagamento": "2026OB0018242",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005447",
+      "valor": 23635.21,
+      "pagamento": "2026OB0018243",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005448",
+      "valor": 21136.64,
+      "pagamento": "2026OB0018192",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005117",
+      "valor": 23635.21,
+      "pagamento": "2026OB0018193",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005121",
+      "valor": 21136.64,
+      "pagamento": "2026OB0018194",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005448",
+      "valor": 23635.21,
+      "pagamento": "2026OB0018195",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005447",
+      "valor": 65908.48,
+      "pagamento": "2026OB0018244",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005136",
+      "valor": 10727.08,
+      "pagamento": "2026OB0018198",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "MDC INDUSTRIA DE CONTEINERES INTELIGENTES LTDA",
+      "empenho": "2026NE0005136",
+      "valor": 10727.08,
+      "pagamento": "2026OB0018199",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0005442",
+      "valor": 106593.21,
+      "pagamento": "2026OB0018245",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0004341",
+      "valor": 240254.01,
+      "pagamento": "2026OB0018246",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0004340",
+      "valor": 240254.01,
+      "pagamento": "2026OB0018247",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0004340",
+      "valor": 53304.71,
+      "pagamento": "2026OB0018248",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0004341",
+      "valor": 88931.38,
+      "pagamento": "2026OB0018249",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0005151",
+      "valor": 361182.55,
+      "pagamento": "2026OB0018250",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0005148",
+      "valor": 541773.83,
+      "pagamento": "2026OB0018251",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0005151",
+      "valor": 361182.55,
+      "pagamento": "2026OB0018252",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0005148",
+      "valor": 541773.83,
+      "pagamento": "2026OB0018253",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0004341",
+      "valor": 21478.91,
+      "pagamento": "2026OB0018254",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "DADY ILHA SOLUCOES INTEGRADAS LTDA",
+      "empenho": "2026NE0005442",
+      "valor": 49680.05,
+      "pagamento": "2026OB0018255",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0005456",
+      "valor": 225533.51,
+      "pagamento": "2026OB0018256",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0004147",
+      "valor": 47082.91,
+      "pagamento": "2026OB0018257",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0004146",
+      "valor": 92646.22,
+      "pagamento": "2026OB0018258",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0005455",
+      "valor": 183293.48,
+      "pagamento": "2026OB0018259",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0004146",
+      "valor": 276481.15,
+      "pagamento": "2026OB0018260",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0005455",
+      "valor": 177288.66,
+      "pagamento": "2026OB0018261",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0004247",
+      "valor": 46488.72,
+      "pagamento": "2026OB0018262",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BC SOBRINHO",
+      "empenho": "2026NE0005456",
+      "valor": 185424.13,
+      "pagamento": "2026OB0018263",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CONTEDU CONSULTORIA CONTABIL E TECNOLOGIA DA INFORMACAO LTDA",
+      "empenho": "2026NE0005259",
+      "valor": 173680,
+      "pagamento": "2026OB0018264",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CONTEDU CONSULTORIA CONTABIL E TECNOLOGIA DA INFORMACAO LTDA",
+      "empenho": "2026NE0005158",
+      "valor": 48800,
+      "pagamento": "2026OB0018265",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CONTEDU CONSULTORIA CONTABIL E TECNOLOGIA DA INFORMACAO LTDA",
+      "empenho": "2026NE0000697",
+      "valor": 6000,
+      "pagamento": "2026OB0018266",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005387",
+      "valor": 279213.06,
+      "pagamento": "2026OB0018267",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005382",
+      "valor": 437293.25,
+      "pagamento": "2026OB0018268",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005383",
+      "valor": 353027.44,
+      "pagamento": "2026OB0018269",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005383",
+      "valor": 461090.96,
+      "pagamento": "2026OB0018270",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005387",
+      "valor": 397596.24,
+      "pagamento": "2026OB0018271",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005382",
+      "valor": 461887.65,
+      "pagamento": "2026OB0018272",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005383",
+      "valor": 155593.18,
+      "pagamento": "2026OB0018273",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "SEVEN AMBIENTAL LTDA",
+      "empenho": "2026NE0005386",
+      "valor": 454739,
+      "pagamento": "2026OB0018274",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BEIRA ALTA INDUSTRIAL LTDA",
+      "empenho": "2026NE0005680",
+      "valor": 129579.17,
+      "pagamento": "2026OB0018275",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BEIRA ALTA INDUSTRIAL LTDA",
+      "empenho": "2026NE0005552",
+      "valor": 123254.98,
+      "pagamento": "2026OB0018276",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BEIRA ALTA INDUSTRIAL LTDA",
+      "empenho": "2026NE0005966",
+      "valor": 124810,
+      "pagamento": "2026OB0018277",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "BEIRA ALTA INDUSTRIAL LTDA",
+      "empenho": "2026NE0005551",
+      "valor": 124168,
+      "pagamento": "2026OB0018278",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0000123",
+      "valor": 120062.59,
+      "pagamento": "2026OB0018279",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0000124",
+      "valor": 866313.54,
+      "pagamento": "2026OB0018280",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0005378",
+      "valor": 565294.46,
+      "pagamento": "2026OB0018281",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0005379",
+      "valor": 565294.42,
+      "pagamento": "2026OB0018282",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0005300",
+      "valor": 184655.18,
+      "pagamento": "2026OB0018283",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000171",
+      "valor": 74522.28,
+      "pagamento": "2026OB0018284",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000172",
+      "valor": 63849.37,
+      "pagamento": "2026OB0018285",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000174",
+      "valor": 88410.49,
+      "pagamento": "2026OB0018286",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0005295",
+      "valor": 49016.52,
+      "pagamento": "2026OB0018287",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0005297",
+      "valor": 196257,
+      "pagamento": "2026OB0018288",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0005296",
+      "valor": 194009.4,
+      "pagamento": "2026OB0018289",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0005295",
+      "valor": 143006.89,
+      "pagamento": "2026OB0018290",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000173",
+      "valor": 129167.48,
+      "pagamento": "2026OB0018291",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000174",
+      "valor": 232032.11,
+      "pagamento": "2026OB0018292",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0005298",
+      "valor": 205025.06,
+      "pagamento": "2026OB0018293",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000174",
+      "valor": 232717.92,
+      "pagamento": "2026OB0018294",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000173",
+      "valor": 143592.01,
+      "pagamento": "2026OB0018295",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0000174",
+      "valor": 113777.18,
+      "pagamento": "2026OB0018296",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "INTELLI PROJETOS E CONSTRUCOES LTDA",
+      "empenho": "2026NE0005154",
+      "valor": 243574.71,
+      "pagamento": "2026OB0018297",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "INTELLI PROJETOS E CONSTRUCOES LTDA",
+      "empenho": "2026NE0005152",
+      "valor": 193639.86,
+      "pagamento": "2026OB0018298",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0004240",
+      "valor": 43269.68,
+      "pagamento": "2026OB0018200",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0004239",
+      "valor": 21634.84,
+      "pagamento": "2026OB0018299",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0004239",
+      "valor": 43269.68,
+      "pagamento": "2026OB0018300",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0004239",
+      "valor": 21634.84,
+      "pagamento": "2026OB0018301",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0005443",
+      "valor": 1694648.11,
+      "pagamento": "2026OB0018302",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0005444",
+      "valor": 867100.46,
+      "pagamento": "2026OB0018303",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0005127",
+      "valor": 43269.68,
+      "pagamento": "2026OB0018304",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "IIN TECNOLOGIAS LTDA",
+      "empenho": "2026NE0005134",
+      "valor": 21634.84,
+      "pagamento": "2026OB0018201",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0000189",
+      "valor": 28876,
+      "pagamento": "2026OB0018202",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0000186",
+      "valor": 7275.2,
+      "pagamento": "2026OB0018203",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0000190",
+      "valor": 27896,
+      "pagamento": "2026OB0018204",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0000185",
+      "valor": 7275.2,
+      "pagamento": "2026OB0018205",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0000188",
+      "valor": 71343,
+      "pagamento": "2026OB0018305",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0000187",
+      "valor": 71276.36,
+      "pagamento": "2026OB0018306",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0004213",
+      "valor": 3637.6,
+      "pagamento": "2026OB0018206",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0004214",
+      "valor": 3637.6,
+      "pagamento": "2026OB0018207",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0004216",
+      "valor": 36900.64,
+      "pagamento": "2026OB0018208",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0004219",
+      "valor": 8914.44,
+      "pagamento": "2026OB0018209",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0004218",
+      "valor": 11008,
+      "pagamento": "2026OB0018210",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0005396",
+      "valor": 17594.6,
+      "pagamento": "2026OB0018211",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0005397",
+      "valor": 20364,
+      "pagamento": "2026OB0018212",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0005395",
+      "valor": 18553.21,
+      "pagamento": "2026OB0018213",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0005394",
+      "valor": 18301.78,
+      "pagamento": "2026OB0018214",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0005393",
+      "valor": 1878.8,
+      "pagamento": "2026OB0018215",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0005398",
+      "valor": 1818.8,
+      "pagamento": "2026OB0018216",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-02",
+      "orgao": "SEDUC",
+      "credor": "M E T INDUSTRIA, COMERCIO E SERVIÇOS GRAFICOS LTDA- EPP",
+      "empenho": "2026NE0004215",
+      "valor": 36405.93,
+      "pagamento": "2026OB0018217",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SUP SERVIÇOS DE CONSTRUÇÕES E MANUTENÇÃO EIRELI",
+      "empenho": "2026NE0001160",
+      "valor": 557665.6,
+      "pagamento": "2026OB0018307",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SUP SERVIÇOS DE CONSTRUÇÕES E MANUTENÇÃO EIRELI",
+      "empenho": "2026NE0004133",
+      "valor": 557664.74,
+      "pagamento": "2026OB0018308",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SUP SERVIÇOS DE CONSTRUÇÕES E MANUTENÇÃO EIRELI",
+      "empenho": "2026NE0001160",
+      "valor": 557665.53,
+      "pagamento": "2026OB0018309",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SUP SERVIÇOS DE CONSTRUÇÕES E MANUTENÇÃO EIRELI",
+      "empenho": "2026NE0004134",
+      "valor": 557664.77,
+      "pagamento": "2026OB0018310",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SUP SERVIÇOS DE CONSTRUÇÕES E MANUTENÇÃO EIRELI",
+      "empenho": "2026NE0004136",
+      "valor": 561350.67,
+      "pagamento": "2026OB0018311",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SUP SERVIÇOS DE CONSTRUÇÕES E MANUTENÇÃO EIRELI",
+      "empenho": "2026NE0004135",
+      "valor": 561350.75,
+      "pagamento": "2026OB0018312",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004496",
+      "valor": 238455.84,
+      "pagamento": "2026OB0018313",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004495",
+      "valor": 451938.31,
+      "pagamento": "2026OB0018314",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005403",
+      "valor": 405369,
+      "pagamento": "2026OB0018315",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004498",
+      "valor": 408589.04,
+      "pagamento": "2026OB0018316",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004497",
+      "valor": 408560,
+      "pagamento": "2026OB0018317",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005410",
+      "valor": 400877.25,
+      "pagamento": "2026OB0018318",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004507",
+      "valor": 427849.24,
+      "pagamento": "2026OB0018319",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005408",
+      "valor": 407269.79,
+      "pagamento": "2026OB0018320",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005409",
+      "valor": 404093.45,
+      "pagamento": "2026OB0018321",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004505",
+      "valor": 176009.91,
+      "pagamento": "2026OB0018322",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004495",
+      "valor": 129181.69,
+      "pagamento": "2026OB0018323",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005403",
+      "valor": 175751,
+      "pagamento": "2026OB0018324",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005409",
+      "valor": 177026.55,
+      "pagamento": "2026OB0018325",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004496",
+      "valor": 242917.97,
+      "pagamento": "2026OB0018326",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004498",
+      "valor": 45833.18,
+      "pagamento": "2026OB0018327",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004496",
+      "valor": 99746.19,
+      "pagamento": "2026OB0018328",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005408",
+      "valor": 173850.21,
+      "pagamento": "2026OB0018329",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004497",
+      "valor": 172560,
+      "pagamento": "2026OB0018330",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0005410",
+      "valor": 180242.75,
+      "pagamento": "2026OB0018331",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEWEN CONSTRUTORA E INCORPORADORA LTDA",
+      "empenho": "2026NE0004498",
+      "valor": 126697.78,
+      "pagamento": "2026OB0018332",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SEMPER VINCIT SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA.",
+      "empenho": "2026NE0005405",
+      "valor": 122830.35,
+      "pagamento": "2026OB0018333",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SEMPER VINCIT SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA.",
+      "empenho": "2026NE0004255",
+      "valor": 102044.35,
+      "pagamento": "2026OB0018334",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SEMPER VINCIT SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA.",
+      "empenho": "2026NE0005405",
+      "valor": 130183.03,
+      "pagamento": "2026OB0018335",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SEMPER VINCIT SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA.",
+      "empenho": "2026NE0005405",
+      "valor": 125950.43,
+      "pagamento": "2026OB0018336",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDRE DE VASCONCELOS GITIRANA",
+      "empenho": "2026NE0004250",
+      "valor": 45622.53,
+      "pagamento": "2026OB0018337",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDRE DE VASCONCELOS GITIRANA",
+      "empenho": "2026NE0004249",
+      "valor": 14037.7,
+      "pagamento": "2026OB0018338",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDRE DE VASCONCELOS GITIRANA",
+      "empenho": "2026NE0004250",
+      "valor": 91243.78,
+      "pagamento": "2026OB0018339",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDRE DE VASCONCELOS GITIRANA",
+      "empenho": "2026NE0004250",
+      "valor": 336904.84,
+      "pagamento": "2026OB0018340",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDRE DE VASCONCELOS GITIRANA",
+      "empenho": "2026NE0004254",
+      "valor": 77207.36,
+      "pagamento": "2026OB0018341",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDRE DE VASCONCELOS GITIRANA",
+      "empenho": "2026NE0004249",
+      "valor": 459734.74,
+      "pagamento": "2026OB0018342",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INNYX EDUCACAO E TECNOLOGIA LTDA",
+      "empenho": "2026NE0002159",
+      "valor": 815900,
+      "pagamento": "2026OB0018344",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INNYX EDUCACAO E TECNOLOGIA LTDA",
+      "empenho": "2026NE0002160",
+      "valor": 587050,
+      "pagamento": "2026OB0018345",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INNYX EDUCACAO E TECNOLOGIA LTDA",
+      "empenho": "2026NE0002159",
+      "valor": 407950,
+      "pagamento": "2026OB0018346",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INNYX EDUCACAO E TECNOLOGIA LTDA",
+      "empenho": "2026NE0000284",
+      "valor": 1154200,
+      "pagamento": "2026OB0018347",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "RGK SERVICOS DE ENGENHARIA LTDA",
+      "empenho": "2026NE0004168",
+      "valor": 203841.63,
+      "pagamento": "2026OB0018343",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0005825",
+      "valor": 273241.77,
+      "pagamento": "2026OB0018348",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0005827",
+      "valor": 303697.65,
+      "pagamento": "2026OB0018349",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0005828",
+      "valor": 269562.08,
+      "pagamento": "2026OB0018350",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0005830",
+      "valor": 147358.86,
+      "pagamento": "2026OB0018351",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0002807",
+      "valor": 98324.76,
+      "pagamento": "2026OB0018352",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0005831",
+      "valor": 157836.34,
+      "pagamento": "2026OB0018353",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "AX2 DO BRASIL LTDA",
+      "empenho": "2026NE0006038",
+      "valor": 1103682.3,
+      "pagamento": "2026OB0018414",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "AX2 DO BRASIL LTDA",
+      "empenho": "2026NE0006039",
+      "valor": 985267.8,
+      "pagamento": "2026OB0018415",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "AX2 DO BRASIL LTDA",
+      "empenho": "2026NE0006038",
+      "valor": 1118254.15,
+      "pagamento": "2026OB0018416",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "AX2 DO BRASIL LTDA",
+      "empenho": "2026NE0006039",
+      "valor": 985267.8,
+      "pagamento": "2026OB0018417",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "POTENCIAL SERVICOS TERCEIRIZADOS DE CONSERVACAO, MANUTENCAO E LIMPEZA LTDA",
+      "empenho": "2026NE0006057",
+      "valor": 1185701.08,
+      "pagamento": "2026OB0018429",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "POTENCIAL SERVICOS TERCEIRIZADOS DE CONSERVACAO, MANUTENCAO E LIMPEZA LTDA",
+      "empenho": "2026NE0006060",
+      "valor": 1064505.42,
+      "pagamento": "2026OB0018430",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "POTENCIAL SERVICOS TERCEIRIZADOS DE CONSERVACAO, MANUTENCAO E LIMPEZA LTDA",
+      "empenho": "2026NE0006047",
+      "valor": 3190325.44,
+      "pagamento": "2026OB0018418",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "POTENCIAL SERVICOS TERCEIRIZADOS DE CONSERVACAO, MANUTENCAO E LIMPEZA LTDA",
+      "empenho": "2026NE0006045",
+      "valor": 3159882.75,
+      "pagamento": "2026OB0018419",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINUM SERVICOS TERCEIRIZADOS LTDA.",
+      "empenho": "2026NE0006062",
+      "valor": 3197069.71,
+      "pagamento": "2026OB0018431",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINUM SERVICOS TERCEIRIZADOS LTDA.",
+      "empenho": "2026NE0006056",
+      "valor": 3172773.38,
+      "pagamento": "2026OB0018432",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINUM SERVICOS TERCEIRIZADOS LTDA.",
+      "empenho": "2026NE0006050",
+      "valor": 1069043.22,
+      "pagamento": "2026OB0018433",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINUM SERVICOS TERCEIRIZADOS LTDA.",
+      "empenho": "2026NE0006051",
+      "valor": 945250.52,
+      "pagamento": "2026OB0018434",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINUM SERVICOS TERCEIRIZADOS LTDA.",
+      "empenho": "2026NE0006052",
+      "valor": 497780.35,
+      "pagamento": "2026OB0018435",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINUM SERVICOS TERCEIRIZADOS LTDA.",
+      "empenho": "2026NE0006053",
+      "valor": 431397.84,
+      "pagamento": "2026OB0018436",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CETREDE - CENTRO DE TREINAMENTO E DESENVOLVIMENTO",
+      "empenho": "2026NE0002161",
+      "valor": 1013473,
+      "pagamento": "2026OB0018400",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CETREDE - CENTRO DE TREINAMENTO E DESENVOLVIMENTO",
+      "empenho": "2026NE0004169",
+      "valor": 86180,
+      "pagamento": "2026OB0018403",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CETREDE - CENTRO DE TREINAMENTO E DESENVOLVIMENTO",
+      "empenho": "2026NE0004169",
+      "valor": 1224614,
+      "pagamento": "2026OB0018405",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CETREDE - CENTRO DE TREINAMENTO E DESENVOLVIMENTO",
+      "empenho": "2026NE0002161",
+      "valor": 595053,
+      "pagamento": "2026OB0018408",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CETREDE - CENTRO DE TREINAMENTO E DESENVOLVIMENTO",
+      "empenho": "2026NE0004169",
+      "valor": 79911,
+      "pagamento": "2026OB0018409",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "FUNDACAO MATIAS MACHLINE",
+      "empenho": "2026NE0007141",
+      "valor": 685818.14,
+      "pagamento": "2026OB0018420",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0004036",
+      "valor": 160368.25,
+      "pagamento": "2026OB0018426",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2025NE0009424",
+      "valor": 292174.48,
+      "pagamento": "2026OB0018427",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2025NE0010078",
+      "valor": 194719.42,
+      "pagamento": "2026OB0018428",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CR OBRAS DA CONSTRUÇÃO LTDA",
+      "empenho": "2026NE0004058",
+      "valor": 160380.47,
+      "pagamento": "2026OB0018422",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MARIO FLAVIO SIMAS NOVO",
+      "empenho": "2026NE0004499",
+      "valor": 5000,
+      "pagamento": "2026OB0018372",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MARIO FLAVIO SIMAS NOVO",
+      "empenho": "2026NE0004499",
+      "valor": 5000,
+      "pagamento": "2026OB0018406",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "JOAO PLACIDO DODO",
+      "empenho": "2026NE0006037",
+      "valor": 45484.02,
+      "pagamento": "2026OB0018438",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "JOAO PLACIDO DODO",
+      "empenho": "2026NE0004583",
+      "valor": 21834.43,
+      "pagamento": "2026OB0018439",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "JOAO PLACIDO DODO",
+      "empenho": "2026NE0005628",
+      "valor": 29312.21,
+      "pagamento": "2026OB0018440",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "JOAO PLACIDO DODO",
+      "empenho": "2026NE0004583",
+      "valor": 20378.8,
+      "pagamento": "2026OB0018441",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INSTITUTO DAS FRANCISCANAS MISSIONARIAS DE MARIA NO BRASIL",
+      "empenho": "2026NE0000214",
+      "valor": 11902.48,
+      "pagamento": "2026OB0018442",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "JOAO PLACIDO DODO",
+      "empenho": "2026NE0005628",
+      "valor": 21618.68,
+      "pagamento": "2026OB0018443",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0004206",
+      "valor": 227411.79,
+      "pagamento": "2026OB0018444",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ARMASETO COMERCIO E SERVICOS LTDA",
+      "empenho": "2026NE0004206",
+      "valor": 182610.53,
+      "pagamento": "2026OB0018445",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INTELLI PROJETOS E CONSTRUCOES LTDA",
+      "empenho": "2026NE0007812",
+      "valor": 594658.12,
+      "pagamento": "2026OB0018454",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INTELLI PROJETOS E CONSTRUCOES LTDA",
+      "empenho": "2026NE0007813",
+      "valor": 280826.79,
+      "pagamento": "2026OB0018455",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE HUMAITA",
+      "empenho": "2026NE0001179",
+      "valor": 17275.17,
+      "pagamento": "2026OB0018486",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE LABREA",
+      "empenho": "2026NE0005682",
+      "valor": 27747.66,
+      "pagamento": "2026OB0018488",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE LABREA",
+      "empenho": "2026NE0005683",
+      "valor": 27747.66,
+      "pagamento": "2026OB0018491",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE LABREA",
+      "empenho": "2026NE0005682",
+      "valor": 27747.66,
+      "pagamento": "2026OB0018492",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "GRANDE LOJA MACONICA DO AMAZONAS GLOMAM",
+      "empenho": "2026NE0004581",
+      "valor": 14067.61,
+      "pagamento": "2026OB0018504",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "GRANDE LOJA MACONICA DO AMAZONAS GLOMAM",
+      "empenho": "2026NE0004581",
+      "valor": 14067.61,
+      "pagamento": "2026OB0018505",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "GRANDE LOJA MACONICA DO AMAZONAS GLOMAM",
+      "empenho": "2026NE0004581",
+      "valor": 14067.61,
+      "pagamento": "2026OB0018506",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0004938",
+      "valor": 18838.56,
+      "pagamento": "2026OB0018508",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0002610",
+      "valor": 19251.82,
+      "pagamento": "2026OB0018509",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0004571",
+      "valor": 12427.2,
+      "pagamento": "2026OB0018412",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0005942",
+      "valor": 18840.6,
+      "pagamento": "2026OB0018413",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0000352",
+      "valor": 10654.38,
+      "pagamento": "2026OB0018507",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE TEFE",
+      "empenho": "2026NE0000695",
+      "valor": 12192.3,
+      "pagamento": "2026OB0018511",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0005943",
+      "valor": 15574.9,
+      "pagamento": "2026OB0018423",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0004938",
+      "valor": 18838.56,
+      "pagamento": "2026OB0018512",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0000352",
+      "valor": 10654.38,
+      "pagamento": "2026OB0018513",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0004571",
+      "valor": 12427.2,
+      "pagamento": "2026OB0018424",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0002610",
+      "valor": 19251.82,
+      "pagamento": "2026OB0018514",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE SAO GABRIEL DA CACHOEIRA",
+      "empenho": "2026NE0004970",
+      "valor": 39560.55,
+      "pagamento": "2026OB0018515",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE SAO GABRIEL DA CACHOEIRA",
+      "empenho": "2026NE0004970",
+      "valor": 39560.55,
+      "pagamento": "2026OB0018523",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONSTRUTORA PHX LTDA",
+      "empenho": "2026NE0004069",
+      "valor": 626947.85,
+      "pagamento": "2026OB0018448",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONTATO SERVICOS DE CONSERVACAO E MANUTENCAO EIRELI",
+      "empenho": "2026NE0006049",
+      "valor": 2514493.66,
+      "pagamento": "2026OB0018524",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CENTRO COMUNITARIO DOM BOSCO",
+      "empenho": "2026NE0005481",
+      "valor": 4314.91,
+      "pagamento": "2026OB0018437",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0000337",
+      "valor": 2882.46,
+      "pagamento": "2026OB0018446",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0000333",
+      "valor": 1012.72,
+      "pagamento": "2026OB0018447",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0002144",
+      "valor": 17698.72,
+      "pagamento": "2026OB0018525",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0002145",
+      "valor": 19828.81,
+      "pagamento": "2026OB0018526",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0006964",
+      "valor": 20863.5,
+      "pagamento": "2026OB0018450",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0006966",
+      "valor": 678421.7,
+      "pagamento": "2026OB0018451",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0006967",
+      "valor": 595232.98,
+      "pagamento": "2026OB0018452",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0006968",
+      "valor": 110895.98,
+      "pagamento": "2026OB0018453",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007034",
+      "valor": 160203.5,
+      "pagamento": "2026OB0018376",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007028",
+      "valor": 49335.92,
+      "pagamento": "2026OB0018377",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007029",
+      "valor": 43300.26,
+      "pagamento": "2026OB0018378",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007030",
+      "valor": 8375.9,
+      "pagamento": "2026OB0018379",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007031",
+      "valor": 146857.85,
+      "pagamento": "2026OB0018380",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007035",
+      "valor": 140575.72,
+      "pagamento": "2026OB0018381",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007032",
+      "valor": 129038.24,
+      "pagamento": "2026OB0018382",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007033",
+      "valor": 24003.9,
+      "pagamento": "2026OB0018383",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007036",
+      "valor": 25979.3,
+      "pagamento": "2026OB0018384",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007037",
+      "valor": 256989.07,
+      "pagamento": "2026OB0018385",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007044",
+      "valor": 31369.3,
+      "pagamento": "2026OB0018386",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007038",
+      "valor": 224714.06,
+      "pagamento": "2026OB0018387",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007039",
+      "valor": 41939.7,
+      "pagamento": "2026OB0018388",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007045",
+      "valor": 5974.66,
+      "pagamento": "2026OB0018389",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007040",
+      "valor": 22330.93,
+      "pagamento": "2026OB0018390",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007046",
+      "valor": 12639.08,
+      "pagamento": "2026OB0018391",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007041",
+      "valor": 19353.81,
+      "pagamento": "2026OB0018392",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007042",
+      "valor": 3853.63,
+      "pagamento": "2026OB0018393",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007043",
+      "valor": 35851.08,
+      "pagamento": "2026OB0018394",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007047",
+      "valor": 11037.51,
+      "pagamento": "2026OB0018395",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007048",
+      "valor": 169715.35,
+      "pagamento": "2026OB0018396",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007049",
+      "valor": 149031.55,
+      "pagamento": "2026OB0018397",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007050",
+      "valor": 27390.76,
+      "pagamento": "2026OB0018398",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "OM BOAT LOGISTICA LTDA",
+      "empenho": "2026NE0007132",
+      "valor": 1948.43,
+      "pagamento": "2026OB0018399",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0004074",
+      "valor": 6269.17,
+      "pagamento": "2026OB0018489",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2025NE0005368",
+      "valor": 12064.8,
+      "pagamento": "2026OB0018375",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0004075",
+      "valor": 128660.4,
+      "pagamento": "2026OB0018490",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005925",
+      "valor": 457061.61,
+      "pagamento": "2026OB0018456",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 49751.14,
+      "pagamento": "2026OB0018457",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005915",
+      "valor": 389222.55,
+      "pagamento": "2026OB0018458",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 115310.21,
+      "pagamento": "2026OB0018459",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005916",
+      "valor": 374367.56,
+      "pagamento": "2026OB0018460",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 158501.75,
+      "pagamento": "2026OB0018461",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005926",
+      "valor": 132016.3,
+      "pagamento": "2026OB0018462",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005918",
+      "valor": 61965.94,
+      "pagamento": "2026OB0018463",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 8562.03,
+      "pagamento": "2026OB0018464",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 290810.14,
+      "pagamento": "2026OB0018465",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005926",
+      "valor": 123225.36,
+      "pagamento": "2026OB0018466",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 79926.27,
+      "pagamento": "2026OB0018467",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005927",
+      "valor": 84986.95,
+      "pagamento": "2026OB0018468",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005915",
+      "valor": 77766.35,
+      "pagamento": "2026OB0018469",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005926",
+      "valor": 220590.37,
+      "pagamento": "2026OB0018470",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005927",
+      "valor": 155822.4,
+      "pagamento": "2026OB0018471",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005928",
+      "valor": 368555.94,
+      "pagamento": "2026OB0018472",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005916",
+      "valor": 258893.99,
+      "pagamento": "2026OB0018473",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 158719.96,
+      "pagamento": "2026OB0018474",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005927",
+      "valor": 128968.14,
+      "pagamento": "2026OB0018475",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 49775.8,
+      "pagamento": "2026OB0018476",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005916",
+      "valor": 286027.94,
+      "pagamento": "2026OB0018477",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005925",
+      "valor": 1736.45,
+      "pagamento": "2026OB0018478",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005927",
+      "valor": 9742.02,
+      "pagamento": "2026OB0018479",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005915",
+      "valor": 163749.11,
+      "pagamento": "2026OB0018480",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005928",
+      "valor": 206096,
+      "pagamento": "2026OB0018481",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005927",
+      "valor": 12980.05,
+      "pagamento": "2026OB0018482",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005926",
+      "valor": 98327.59,
+      "pagamento": "2026OB0018483",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005927",
+      "valor": 61621.89,
+      "pagamento": "2026OB0018484",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005919",
+      "valor": 9141.95,
+      "pagamento": "2026OB0018485",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SOCIEDADE MERIDIONAL DE EDUCACAO SOME",
+      "empenho": "2026NE0004937",
+      "valor": 33814.48,
+      "pagamento": "2026OB0018527",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "UATUMÃ SERVIÇOS DE CONSTRUÇÃO E EVENTOS EIRELI",
+      "empenho": "2026NE0005915",
+      "valor": 248486.67,
+      "pagamento": "2026OB0018493",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASS DOS PEQ PROD RURAIS DA V DE CUINHA DO MUN DE ANAMA",
+      "empenho": "2026NE0006707",
+      "valor": 2004.57,
+      "pagamento": "2026OB0018355",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ABN GESTAO IMOBILIARIA LTDA",
+      "empenho": "2026NE0001124",
+      "valor": 142800,
+      "pagamento": "2026OB0018528",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ABN GESTAO IMOBILIARIA LTDA",
+      "empenho": "2026NE0004565",
+      "valor": 209440,
+      "pagamento": "2026OB0018529",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ABN GESTAO IMOBILIARIA LTDA",
+      "empenho": "2026NE0004565",
+      "valor": 209440,
+      "pagamento": "2026OB0018530",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ABN GESTAO IMOBILIARIA LTDA",
+      "empenho": "2026NE0001124",
+      "valor": 142800,
+      "pagamento": "2026OB0018531",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONSULTORIA EM GESTÃO EMP. AMAZONAS STAFF LT",
+      "empenho": "2026NE0004566",
+      "valor": 42924.96,
+      "pagamento": "2026OB0018532",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS AGRICULTORES FAMILIARES DO PDS CUIEIRAS AAFPDS CUIEIRAS",
+      "empenho": "2026NE0007464",
+      "valor": 2083.56,
+      "pagamento": "2026OB0018356",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0004570",
+      "valor": 38080,
+      "pagamento": "2026OB0018533",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PROATIVA SERVICO E MANUTENCAO DE OBRAS LTDA",
+      "empenho": "2026NE0001610",
+      "valor": 173494.65,
+      "pagamento": "2026OB0018354",
+      "categoria": "REALIZAÇÃO DE OBRAS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "B2 GESTAO EMPRESARIAL LTDA",
+      "empenho": "2026NE0001128",
+      "valor": 123760,
+      "pagamento": "2026OB0018534",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ELIABE DOS SANTOS DE CASTRO",
+      "empenho": "2026NE0006714",
+      "valor": 10087.52,
+      "pagamento": "2026OB0018360",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0002191",
+      "valor": 21088.25,
+      "pagamento": "2026OB0018535",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0002191",
+      "valor": 21088.25,
+      "pagamento": "2026OB0018536",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0002191",
+      "valor": 21088.25,
+      "pagamento": "2026OB0018537",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0002191",
+      "valor": 21088.25,
+      "pagamento": "2026OB0018538",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2025NE0009950",
+      "valor": 2811.77,
+      "pagamento": "2026OB0018410",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0002191",
+      "valor": 21088.25,
+      "pagamento": "2026OB0018539",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0004570",
+      "valor": 38080,
+      "pagamento": "2026OB0018540",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0005960",
+      "valor": 38080,
+      "pagamento": "2026OB0018541",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "WD EDUCACIONAL LTDA",
+      "empenho": "2026NE0002213",
+      "valor": 142800,
+      "pagamento": "2026OB0018542",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004587",
+      "valor": 15004.34,
+      "pagamento": "2026OB0018494",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004593",
+      "valor": 229182.42,
+      "pagamento": "2026OB0018495",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0000346",
+      "valor": 14040.81,
+      "pagamento": "2026OB0018543",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA AGROPECUARIA DOS PRODUTORES RURAIS DA AM-010",
+      "empenho": "2026NE0006014",
+      "valor": 3449.25,
+      "pagamento": "2026OB0018361",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004588",
+      "valor": 62600.31,
+      "pagamento": "2026OB0018496",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004590",
+      "valor": 29874.41,
+      "pagamento": "2026OB0018497",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004595",
+      "valor": 135661.89,
+      "pagamento": "2026OB0018498",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004589",
+      "valor": 15679.13,
+      "pagamento": "2026OB0018499",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004591",
+      "valor": 81214.43,
+      "pagamento": "2026OB0018500",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004592",
+      "valor": 31300.16,
+      "pagamento": "2026OB0018501",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004592",
+      "valor": 31300.16,
+      "pagamento": "2026OB0018502",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ANDREY E SOUZA SERVICOS DE CONSTRUCAO CIVIL LTDA",
+      "empenho": "2026NE0004595",
+      "valor": 133985.97,
+      "pagamento": "2026OB0018503",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0003968",
+      "valor": 7817.87,
+      "pagamento": "2026OB0018487",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0000349",
+      "valor": 6791.27,
+      "pagamento": "2026OB0018544",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0003968",
+      "valor": 7817.87,
+      "pagamento": "2026OB0018449",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0002081",
+      "valor": 28919.7,
+      "pagamento": "2026OB0018545",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0000349",
+      "valor": 6791.27,
+      "pagamento": "2026OB0018546",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000642",
+      "valor": 311530.6,
+      "pagamento": "2026OB0018547",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0002081",
+      "valor": 28919.7,
+      "pagamento": "2026OB0018548",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "FREITAS E BARBOSA CENTRO EDUCACIONAL LTDA",
+      "empenho": "2026NE0000211",
+      "valor": 9854.8,
+      "pagamento": "2026OB0018549",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000641",
+      "valor": 239538.22,
+      "pagamento": "2026OB0018550",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000649",
+      "valor": 27030.35,
+      "pagamento": "2026OB0018551",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000642",
+      "valor": 71992.38,
+      "pagamento": "2026OB0018552",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000653",
+      "valor": 35428.13,
+      "pagamento": "2026OB0018553",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000642",
+      "valor": 311530.6,
+      "pagamento": "2026OB0018554",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000653",
+      "valor": 62458.48,
+      "pagamento": "2026OB0018555",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000653",
+      "valor": 62458.48,
+      "pagamento": "2026OB0018556",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000653",
+      "valor": 62458.48,
+      "pagamento": "2026OB0018557",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "SELF BRASIL SOLUCOES LTDA",
+      "empenho": "2026NE0004237",
+      "valor": 64654.95,
+      "pagamento": "2026OB0018510",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOC DOS AGOSTINIANOS RECOLETOS DO NORTE DO BRASI",
+      "empenho": "2026NE0004731",
+      "valor": 25141.98,
+      "pagamento": "2026OB0018558",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "COLEGIO AMAZONENSE CRISTO REDENTOR LTDA",
+      "empenho": "2026NE0004978",
+      "valor": 96152,
+      "pagamento": "2026OB0018559",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2025NE0007318",
+      "valor": 25865.28,
+      "pagamento": "2026OB0018357",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004073",
+      "valor": 32369.79,
+      "pagamento": "2026OB0018516",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004557",
+      "valor": 183530.08,
+      "pagamento": "2026OB0018517",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004073",
+      "valor": 119478.94,
+      "pagamento": "2026OB0018518",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004071",
+      "valor": 60728.63,
+      "pagamento": "2026OB0018519",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004555",
+      "valor": 104666.92,
+      "pagamento": "2026OB0018520",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004064",
+      "valor": 27462.44,
+      "pagamento": "2026OB0018521",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PS SERVICOS DE CONSTRUCOES LTDA",
+      "empenho": "2026NE0004062",
+      "valor": 143595.39,
+      "pagamento": "2026OB0018522",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "COLEGIO AMAZONENSE CRISTO REDENTOR LTDA",
+      "empenho": "2026NE0004978",
+      "valor": 96152,
+      "pagamento": "2026OB0018560",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "J L S SERVICOS COMBINADOS E OBRAS LTDA",
+      "empenho": "2026NE0002079",
+      "valor": 198650.22,
+      "pagamento": "2026OB0018358",
+      "categoria": "REALIZAÇÃO DE OBRAS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "COMERCIAL DE ESTIVAS REGO LTDA",
+      "empenho": "2026NE0000159",
+      "valor": 139944,
+      "pagamento": "2026OB0018561",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL SAO JUDAS TADEU LTDA",
+      "empenho": "2026NE0000331",
+      "valor": 104720,
+      "pagamento": "2026OB0018562",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INLOC ADMINISTRACAO DE IMOVEIS LTDA",
+      "empenho": "2026NE0000712",
+      "valor": 147560,
+      "pagamento": "2026OB0018564",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INLOC ADMINISTRACAO DE IMOVEIS LTDA",
+      "empenho": "2026NE0001918",
+      "valor": 123760,
+      "pagamento": "2026OB0018563",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INSTITUTO DAS FRANCISCANAS MISSIONARIAS DE MARIA NO BRASIL",
+      "empenho": "2026NE0000168",
+      "valor": 12783.16,
+      "pagamento": "2026OB0018565",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "PLATINA SERVICOS DE ENGENHARIA LTDA",
+      "empenho": "2026NE0007518",
+      "valor": 45751.45,
+      "pagamento": "2026OB0018407",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "VIA DIRETA TELECOMUNICACOES VIA SATELITE E INTERNET LTDA",
+      "empenho": "2026NE0003019",
+      "valor": 402500,
+      "pagamento": "2026OB0018359",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASPREM-ASSOC DOS PRODUTORES RURAIS DO ENTORNO DE MANAUS",
+      "empenho": "2026NE0005000",
+      "valor": 6903.16,
+      "pagamento": "2026OB0018362",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASPREM-ASSOC DOS PRODUTORES RURAIS DO ENTORNO DE MANAUS",
+      "empenho": "2026NE0005001",
+      "valor": 4598.5,
+      "pagamento": "2026OB0018363",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INSTITUTO DAS FRANCISCANAS MISSIONARIAS DE MARIA NO BRASIL",
+      "empenho": "2026NE0000214",
+      "valor": 11902.48,
+      "pagamento": "2026OB0018566",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "INSTITUTO DAS FRANCISCANAS MISSIONARIAS DE MARIA NO BRASIL",
+      "empenho": "2026NE0000214",
+      "valor": 11902.48,
+      "pagamento": "2026OB0018567",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "FAR LOCACAO E ADMINISTRACAO DE IMOVEIS PROPRIOS LTDA",
+      "empenho": "2026NE0002591",
+      "valor": 85680,
+      "pagamento": "2026OB0018421",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "FAR LOCACAO E ADMINISTRACAO DE IMOVEIS PROPRIOS LTDA",
+      "empenho": "2026NE0002591",
+      "valor": 85680,
+      "pagamento": "2026OB0018425",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007526",
+      "valor": 2161.65,
+      "pagamento": "2026OB0018364",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007522",
+      "valor": 2383.33,
+      "pagamento": "2026OB0018365",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007524",
+      "valor": 2608.88,
+      "pagamento": "2026OB0018366",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007520",
+      "valor": 2473.43,
+      "pagamento": "2026OB0018367",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007523",
+      "valor": 4237.63,
+      "pagamento": "2026OB0018411",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEUZA DA SILVA MARTINS",
+      "empenho": "2026NE0003531",
+      "valor": 588.84,
+      "pagamento": "2026OB0018368",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "NEUZA DA SILVA MARTINS",
+      "empenho": "2026NE0003530",
+      "valor": 949.01,
+      "pagamento": "2026OB0018369",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
+      "empenho": "2026NE0006249",
+      "valor": 160316.8,
+      "pagamento": "2026OB0018568",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
+      "empenho": "2026NE0005688",
+      "valor": 142800,
+      "pagamento": "2026OB0018569",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-03",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0002658",
+      "valor": 878.54,
+      "pagamento": "2026OB0018370",
+      "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-03T01:05:10.138Z"
+  "sincronizado_em": "2026-12-04T01:09:52.499Z"
 }
