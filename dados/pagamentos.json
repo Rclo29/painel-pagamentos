@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03",
+  "atualizado_em": "2026-12-04",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -20471,24 +20471,6 @@
     {
       "data": "2026-12-03",
       "orgao": "SEDUC",
-      "credor": "NEUZA DA SILVA MARTINS",
-      "empenho": "2026NE0003531",
-      "valor": 588.84,
-      "pagamento": "2026OB0018368",
-      "categoria": "FORNECIMENTO DE BENS"
-    },
-    {
-      "data": "2026-12-03",
-      "orgao": "SEDUC",
-      "credor": "NEUZA DA SILVA MARTINS",
-      "empenho": "2026NE0003530",
-      "valor": 949.01,
-      "pagamento": "2026OB0018369",
-      "categoria": "FORNECIMENTO DE BENS"
-    },
-    {
-      "data": "2026-12-03",
-      "orgao": "SEDUC",
       "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
       "empenho": "2026NE0006249",
       "valor": 160316.8,
@@ -20514,5 +20496,5 @@
       "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-04T01:09:52.499Z"
+  "sincronizado_em": "2026-12-05T01:03:47.723Z"
 }
