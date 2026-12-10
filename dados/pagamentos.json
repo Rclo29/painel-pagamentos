@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08",
+  "atualizado_em": "2026-12-09",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -20494,7 +20494,196 @@
       "valor": 878.54,
       "pagamento": "2026OB0018370",
       "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA AGROPECUARIA DOS PRODUTORES RURAIS DA AM-010",
+      "empenho": "2026NE0006013",
+      "valor": 5526.84,
+      "pagamento": "2026OB0019289",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DE MANAUS - MANAUS AGRO",
+      "empenho": "2026NE0005372",
+      "valor": 261269.68,
+      "pagamento": "2026OB0019290",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "MARIA DE JESUS SANTOS DA SILVA",
+      "empenho": "2026NE0008054",
+      "valor": 824.77,
+      "pagamento": "2026OB0019291",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DE MANAUS - MANAUS AGRO",
+      "empenho": "2026NE0005372",
+      "valor": 258676.27,
+      "pagamento": "2026OB0019292",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007525",
+      "valor": 3261.3,
+      "pagamento": "2026OB0019293",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007521",
+      "valor": 3933.14,
+      "pagamento": "2026OB0019294",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO BOM JESUS DA RESEX ARAPIXI",
+      "empenho": "2026NE0006517",
+      "valor": 18525.62,
+      "pagamento": "2026OB0019295",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS AGRIGULTORES FAMILIARES DO ALTO URUPADI - MAUES-AM - AAFAU",
+      "empenho": "2026NE0006478",
+      "valor": 10762.28,
+      "pagamento": "2026OB0019296",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DA COMUNIDADE INDIGENA TICUNA BOM PASTOR DO MUNICIPIO DE AMATURA",
+      "empenho": "2026NE0004946",
+      "valor": 4119.68,
+      "pagamento": "2026OB0019297",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0006507",
+      "valor": 2383.02,
+      "pagamento": "2026OB0019298",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0006508",
+      "valor": 1558.01,
+      "pagamento": "2026OB0019299",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0006509",
+      "valor": 1205.67,
+      "pagamento": "2026OB0019300",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0006510",
+      "valor": 543.98,
+      "pagamento": "2026OB0019301",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0006512",
+      "valor": 1394.52,
+      "pagamento": "2026OB0019302",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DA REGIAO NORTE - ASPRONORTE",
+      "empenho": "2026NE0006513",
+      "valor": 914.48,
+      "pagamento": "2026OB0019303",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005439",
+      "valor": 3393.68,
+      "pagamento": "2026OB0019304",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005440",
+      "valor": 1975.64,
+      "pagamento": "2026OB0019305",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005431",
+      "valor": 7658.61,
+      "pagamento": "2026OB0019306",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005432",
+      "valor": 4830.28,
+      "pagamento": "2026OB0019307",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005433",
+      "valor": 5875.82,
+      "pagamento": "2026OB0019308",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005434",
+      "valor": 3557.42,
+      "pagamento": "2026OB0019309",
+      "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-09T01:03:35.847Z"
+  "sincronizado_em": "2026-12-10T00:59:44.669Z"
 }
