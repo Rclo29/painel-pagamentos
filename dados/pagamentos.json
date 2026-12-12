@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-11",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -20683,7 +20683,394 @@
       "valor": 3557.42,
       "pagamento": "2026OB0019309",
       "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ALESSANDRO FERREIRA GARCIA",
+      "empenho": "2026NE0005981",
+      "valor": 3110.25,
+      "pagamento": "2026OB0019333",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DA COMUNIDADE INDIGENA TICUNA BOM PASTOR DO MUNICIPIO DE AMATURA",
+      "empenho": "2026NE0004945",
+      "valor": 6303.62,
+      "pagamento": "2026OB0019334",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ALESSANDRO FERREIRA GARCIA",
+      "empenho": "2026NE0005980",
+      "valor": 4842.85,
+      "pagamento": "2026OB0019335",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008021",
+      "valor": 7699.63,
+      "pagamento": "2026OB0019336",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008023",
+      "valor": 572.84,
+      "pagamento": "2026OB0019337",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008024",
+      "valor": 301.19,
+      "pagamento": "2026OB0019338",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008022",
+      "valor": 4710.55,
+      "pagamento": "2026OB0019339",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008013",
+      "valor": 8951.8,
+      "pagamento": "2026OB0019340",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008014",
+      "valor": 5820.17,
+      "pagamento": "2026OB0019341",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008015",
+      "valor": 6174.42,
+      "pagamento": "2026OB0019342",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008016",
+      "valor": 3978.68,
+      "pagamento": "2026OB0019343",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008017",
+      "valor": 2244.54,
+      "pagamento": "2026OB0019344",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008018",
+      "valor": 1374.16,
+      "pagamento": "2026OB0019345",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008019",
+      "valor": 2080.35,
+      "pagamento": "2026OB0019346",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008020",
+      "valor": 1194.93,
+      "pagamento": "2026OB0019347",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008009",
+      "valor": 19595.36,
+      "pagamento": "2026OB0019348",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008010",
+      "valor": 12789.04,
+      "pagamento": "2026OB0019349",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005353",
+      "valor": 619.43,
+      "pagamento": "2026OB0019350",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008011",
+      "valor": 3464.68,
+      "pagamento": "2026OB0019351",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005354",
+      "valor": 492.34,
+      "pagamento": "2026OB0019352",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0008012",
+      "valor": 2126.61,
+      "pagamento": "2026OB0019353",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005355",
+      "valor": 421.66,
+      "pagamento": "2026OB0019354",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005356",
+      "valor": 431.03,
+      "pagamento": "2026OB0019355",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "NEUZA DA SILVA MARTINS",
+      "empenho": "2026NE0003531",
+      "valor": 588.84,
+      "pagamento": "2026OB0019356",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "NEUZA DA SILVA MARTINS",
+      "empenho": "2026NE0003530",
+      "valor": 949.01,
+      "pagamento": "2026OB0019357",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005357",
+      "valor": 422.29,
+      "pagamento": "2026OB0019358",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005358",
+      "valor": 278.23,
+      "pagamento": "2026OB0019359",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005359",
+      "valor": 490.09,
+      "pagamento": "2026OB0019360",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005360",
+      "valor": 329.18,
+      "pagamento": "2026OB0019361",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇÃO COMUNITARIA AGRICOLA SAO FRANCISCO DO CARAMURI",
+      "empenho": "2026NE0005555",
+      "valor": 18621.22,
+      "pagamento": "2026OB0019362",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "SEBASTIAO FERMIN",
+      "empenho": "2026NE0005705",
+      "valor": 9635.28,
+      "pagamento": "2026OB0019363",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "JESUS NAZARENO FERNANDES LOPES",
+      "empenho": "2026NE0006481",
+      "valor": 39536.64,
+      "pagamento": "2026OB0019364",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ANUNCIATA REZENDE MARQUES",
+      "empenho": "2026NE0005289",
+      "valor": 549.15,
+      "pagamento": "2026OB0019365",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ANUNCIATA REZENDE MARQUES",
+      "empenho": "2026NE0005290",
+      "valor": 338.49,
+      "pagamento": "2026OB0019366",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005361",
+      "valor": 613.35,
+      "pagamento": "2026OB0019367",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005362",
+      "valor": 526.11,
+      "pagamento": "2026OB0019368",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005363",
+      "valor": 91.5,
+      "pagamento": "2026OB0019369",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DE PRODUTORES E CRIADORES DA ILHA DO JANUARIO E PARANA DA EVA",
+      "empenho": "2026NE0005364",
+      "valor": 91.5,
+      "pagamento": "2026OB0019370",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇÃO COMUNITARIA AGRICOLA SAO FRANCISCO DO CARAMURI",
+      "empenho": "2026NE0005556",
+      "valor": 12399.72,
+      "pagamento": "2026OB0019371",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005435",
+      "valor": 2953.94,
+      "pagamento": "2026OB0019372",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005436",
+      "valor": 1738.37,
+      "pagamento": "2026OB0019373",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005437",
+      "valor": 72599.15,
+      "pagamento": "2026OB0019374",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-11",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIAÇAO SOLIDARIA DE PESCADORES AQUICULTORES E TRABALHADORES DA ACRICUL FAM DE PARINTINS E",
+      "empenho": "2026NE0005438",
+      "valor": 48191.67,
+      "pagamento": "2026OB0019375",
+      "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-11T00:59:13.328Z"
+  "sincronizado_em": "2026-12-12T00:59:38Z"
 }
