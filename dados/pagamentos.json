@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-14",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -20516,15 +20516,6 @@
     {
       "data": "2026-12-07",
       "orgao": "SEDUC",
-      "credor": "MARIA DE JESUS SANTOS DA SILVA",
-      "empenho": "2026NE0008054",
-      "valor": 824.77,
-      "pagamento": "2026OB0019291",
-      "categoria": "FORNECIMENTO DE BENS"
-    },
-    {
-      "data": "2026-12-07",
-      "orgao": "SEDUC",
       "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DE MANAUS - MANAUS AGRO",
       "empenho": "2026NE0005372",
       "valor": 258676.27,
@@ -21072,5 +21063,5 @@
       "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-14T00:59:54.489Z"
+  "sincronizado_em": "2026-12-15T01:03:38.339Z"
 }
