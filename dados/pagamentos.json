@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -20676,6 +20676,15 @@
       "categoria": "FORNECIMENTO DE BENS"
     },
     {
+      "data": "2026-12-07",
+      "orgao": "SEDUC",
+      "credor": "MARIA DE JESUS SANTOS DA SILVA",
+      "empenho": "2026NE0008054",
+      "valor": 824.77,
+      "pagamento": "2026OB0019615",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
       "data": "2026-12-11",
       "orgao": "SEDUC",
       "credor": "ALESSANDRO FERREIRA GARCIA",
@@ -21061,7 +21070,547 @@
       "valor": 48191.67,
       "pagamento": "2026OB0019375",
       "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "SEBASTIAO FERMIN",
+      "empenho": "2026NE0005706",
+      "valor": 6149.8,
+      "pagamento": "2026OB0019617",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "BELMIRO RAMIRES RABELO",
+      "empenho": "2026NE0005714",
+      "valor": 3353.3,
+      "pagamento": "2026OB0019618",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "BELMIRO RAMIRES RABELO",
+      "empenho": "2026NE0005715",
+      "valor": 1977.37,
+      "pagamento": "2026OB0019619",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CARLIOMAR RABELO FRANCO",
+      "empenho": "2026NE0006071",
+      "valor": 3034.66,
+      "pagamento": "2026OB0019620",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CARLIOMAR RABELO FRANCO",
+      "empenho": "2026NE0006072",
+      "valor": 1741.86,
+      "pagamento": "2026OB0019621",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ELIETE MATOS DA SILVA",
+      "empenho": "2026NE0006710",
+      "valor": 6276.67,
+      "pagamento": "2026OB0019622",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ELIANE EVANGELISTA MIGUEL",
+      "empenho": "2026NE0006486",
+      "valor": 14186.51,
+      "pagamento": "2026OB0019623",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ZENILDA MARTINS FERREIRA",
+      "empenho": "2026NE0007172",
+      "valor": 6665.56,
+      "pagamento": "2026OB0019624",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS AGRIGULTORES FAMILIARES DO ALTO URUPADI - MAUES-AM - AAFAU",
+      "empenho": "2026NE0006477",
+      "valor": 16314.82,
+      "pagamento": "2026OB0019625",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "APARECIDA DE LIMA DA SILVA",
+      "empenho": "2026NE0003033",
+      "valor": 926,
+      "pagamento": "2026OB0019626",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "APARECIDA DE LIMA DA SILVA",
+      "empenho": "2026NE0003034",
+      "valor": 581.5,
+      "pagamento": "2026OB0019627",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MARIAZINHA DA COSTA SILVA",
+      "empenho": "2026NE0005428",
+      "valor": 2166.56,
+      "pagamento": "2026OB0019628",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CELIA GONCALVES CANDIDO",
+      "empenho": "2026NE0002705",
+      "valor": 975.32,
+      "pagamento": "2026OB0019629",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CELIA GONCALVES CANDIDO",
+      "empenho": "2026NE0002706",
+      "valor": 559.99,
+      "pagamento": "2026OB0019630",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MARIAZINHA DA COSTA SILVA",
+      "empenho": "2026NE0005427",
+      "valor": 3646.86,
+      "pagamento": "2026OB0019631",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS ASSENTADOS MORADORES E TRABALHADORES NA AGRICULTURA FAMILIAR DO RAMAL",
+      "empenho": "2026NE0008133",
+      "valor": 37404.12,
+      "pagamento": "2026OB0019632",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS ASSENTADOS MORADORES E TRABALHADORES NA AGRICULTURA FAMILIAR DO RAMAL",
+      "empenho": "2026NE0008134",
+      "valor": 24936.08,
+      "pagamento": "2026OB0019633",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "INSTITUTO DAS FRANCISCANAS MISSIONARIAS DE MARIA NO BRASIL",
+      "empenho": "2026NE0000168",
+      "valor": 12783.16,
+      "pagamento": "2026OB0019575",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "JOAO PLACIDO DODO",
+      "empenho": "2026NE0006037",
+      "valor": 57169.33,
+      "pagamento": "2026OB0019576",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "INLOC ADMINISTRACAO DE IMOVEIS LTDA",
+      "empenho": "2026NE0000712",
+      "valor": 147560,
+      "pagamento": "2026OB0019577",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "INSTITUTO DAS FRANCISCANAS MISSIONARIAS DE MARIA NO BRASIL",
+      "empenho": "2026NE0000168",
+      "valor": 12783.16,
+      "pagamento": "2026OB0019578",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
+      "empenho": "2026NE0006249",
+      "valor": 160316.8,
+      "pagamento": "2026OB0019579",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CONSULTORIA EM GESTÃO EMP. AMAZONAS STAFF LT",
+      "empenho": "2026NE0004566",
+      "valor": 42924.96,
+      "pagamento": "2026OB0019580",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MARIO FLAVIO SIMAS NOVO",
+      "empenho": "2026NE0004499",
+      "valor": 5000,
+      "pagamento": "2026OB0019581",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MIX SOLUCOES EM GESTAO DE RECURSOS LTDA",
+      "empenho": "2026NE0002631",
+      "valor": 28101.61,
+      "pagamento": "2026OB0019582",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MIX SOLUCOES EM GESTAO DE RECURSOS LTDA",
+      "empenho": "2026NE0002631",
+      "valor": 28101.61,
+      "pagamento": "2026OB0019583",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "COMERCIAL DE ESTIVAS REGO LTDA",
+      "empenho": "2026NE0000159",
+      "valor": 139944,
+      "pagamento": "2026OB0019584",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
+      "empenho": "2026NE0005688",
+      "valor": 142800,
+      "pagamento": "2026OB0019585",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MIX SOLUCOES EM GESTAO DE RECURSOS LTDA",
+      "empenho": "2026NE0002631",
+      "valor": 28101.61,
+      "pagamento": "2026OB0019586",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PESCARA PARTICIPAÇÕES LTDA",
+      "empenho": "2026NE0004607",
+      "valor": 90100.89,
+      "pagamento": "2026OB0019587",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0002145",
+      "valor": 19828.81,
+      "pagamento": "2026OB0019588",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MARIA DA CONCEICAO RIBEIRO LINS DA SILVA",
+      "empenho": "2026NE0000164",
+      "valor": 7295.05,
+      "pagamento": "2026OB0019589",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "MIX SOLUCOES EM GESTAO DE RECURSOS LTDA",
+      "empenho": "2026NE0002631",
+      "valor": 28101.61,
+      "pagamento": "2026OB0019590",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CONSULTORIA EM GESTÃO EMP. AMAZONAS STAFF LT",
+      "empenho": "2026NE0004566",
+      "valor": 41494.13,
+      "pagamento": "2026OB0019591",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0003968",
+      "valor": 7817.87,
+      "pagamento": "2026OB0019592",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0000349",
+      "valor": 6791.27,
+      "pagamento": "2026OB0019593",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0003968",
+      "valor": 7817.87,
+      "pagamento": "2026OB0019594",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0000349",
+      "valor": 6564.89,
+      "pagamento": "2026OB0019595",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2025NE0011112",
+      "valor": 226.38,
+      "pagamento": "2026OB0019596",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0002081",
+      "valor": 28919.7,
+      "pagamento": "2026OB0019597",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PAROQUIA SAO FRANCISCO DE EIRUNEPE",
+      "empenho": "2026NE0002081",
+      "valor": 28919.7,
+      "pagamento": "2026OB0019598",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0004938",
+      "valor": 18838.56,
+      "pagamento": "2026OB0019599",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE PARINTINS",
+      "empenho": "2026NE0004571",
+      "valor": 12427.2,
+      "pagamento": "2026OB0019600",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0000337",
+      "valor": 3895.18,
+      "pagamento": "2026OB0019601",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ROSINEI COSTA BARROS",
+      "empenho": "2026NE0000166",
+      "valor": 28045.24,
+      "pagamento": "2026OB0019668",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PESCARA PARTICIPAÇÕES LTDA",
+      "empenho": "2026NE0003953",
+      "valor": 83791.3,
+      "pagamento": "2026OB0019602",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PESCARA PARTICIPAÇÕES LTDA",
+      "empenho": "2026NE0004606",
+      "valor": 6309.59,
+      "pagamento": "2026OB0019603",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "ROSINEI COSTA BARROS",
+      "empenho": "2026NE0000166",
+      "valor": 28045.24,
+      "pagamento": "2026OB0019604",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0006256",
+      "valor": 27023.52,
+      "pagamento": "2026OB0019605",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0006255",
+      "valor": 27023.52,
+      "pagamento": "2026OB0019606",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0006256",
+      "valor": 21618.81,
+      "pagamento": "2026OB0019607",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0006255",
+      "valor": 5404.71,
+      "pagamento": "2026OB0019608",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE TEFE",
+      "empenho": "2026NE0000695",
+      "valor": 12192.3,
+      "pagamento": "2026OB0019609",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL SAO JUDAS TADEU LTDA",
+      "empenho": "2026NE0000330",
+      "valor": 82720,
+      "pagamento": "2026OB0019610",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL SAO JUDAS TADEU LTDA",
+      "empenho": "2026NE0000331",
+      "valor": 22000,
+      "pagamento": "2026OB0019611",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE LABREA",
+      "empenho": "2026NE0005683",
+      "valor": 27747.66,
+      "pagamento": "2026OB0019612",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE TEFE",
+      "empenho": "2026NE0002212",
+      "valor": 23549,
+      "pagamento": "2026OB0019613",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DO ALTO SOLIMOES",
+      "empenho": "2026NE0004564",
+      "valor": 20056.52,
+      "pagamento": "2026OB0019614",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "B2 GESTAO EMPRESARIAL LTDA",
+      "empenho": "2026NE0001128",
+      "valor": 123760,
+      "pagamento": "2026OB0019616",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-16",
+      "orgao": "SEDUC",
+      "credor": "J L S SERVICOS COMBINADOS E OBRAS LTDA",
+      "empenho": "2026NE0002079",
+      "valor": 141993.15,
+      "pagamento": "2026OB0019669",
+      "categoria": "REALIZAÇÃO DE OBRAS"
     }
   ],
-  "sincronizado_em": "2026-12-16T00:59:46.980Z"
+  "sincronizado_em": "2026-12-17T01:00:12.168Z"
 }
