@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -21610,7 +21610,223 @@
       "valor": 141993.15,
       "pagamento": "2026OB0019669",
       "categoria": "REALIZAÇÃO DE OBRAS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "VIA DIRETA TELECOMUNICACOES VIA SATELITE E INTERNET LTDA",
+      "empenho": "2026NE0006225",
+      "valor": 58630,
+      "pagamento": "2026OB0019670",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "PEDRO FILHO CARDOSO MARINHO",
+      "empenho": "2026NE0006711",
+      "valor": 12408.58,
+      "pagamento": "2026OB0019671",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007221",
+      "valor": 28139.64,
+      "pagamento": "2026OB0019672",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007222",
+      "valor": 115235.02,
+      "pagamento": "2026OB0019673",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007223",
+      "valor": 69572.64,
+      "pagamento": "2026OB0019674",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007224",
+      "valor": 88997.11,
+      "pagamento": "2026OB0019675",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007225",
+      "valor": 66057.16,
+      "pagamento": "2026OB0019676",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007196",
+      "valor": 908.81,
+      "pagamento": "2026OB0019677",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007197",
+      "valor": 608.35,
+      "pagamento": "2026OB0019678",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007198",
+      "valor": 1318.06,
+      "pagamento": "2026OB0019679",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007199",
+      "valor": 480.27,
+      "pagamento": "2026OB0019680",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007216",
+      "valor": 974.16,
+      "pagamento": "2026OB0019681",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007217",
+      "valor": 426.62,
+      "pagamento": "2026OB0019682",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007218",
+      "valor": 80,
+      "pagamento": "2026OB0019683",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007219",
+      "valor": 40,
+      "pagamento": "2026OB0019684",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007220",
+      "valor": 42921.59,
+      "pagamento": "2026OB0019685",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007200",
+      "valor": 1029.19,
+      "pagamento": "2026OB0019686",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007206",
+      "valor": 3621.81,
+      "pagamento": "2026OB0019687",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007207",
+      "valor": 2052.73,
+      "pagamento": "2026OB0019688",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007208",
+      "valor": 1929.38,
+      "pagamento": "2026OB0019689",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007209",
+      "valor": 1110.75,
+      "pagamento": "2026OB0019690",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007210",
+      "valor": 3327.85,
+      "pagamento": "2026OB0019691",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "PEDRO NETO GONCALVES DE FREITAS",
+      "empenho": "2026NE0005699",
+      "valor": 819.43,
+      "pagamento": "2026OB0019692",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-17",
+      "orgao": "SEDUC",
+      "credor": "PEDRO NETO GONCALVES DE FREITAS",
+      "empenho": "2026NE0005700",
+      "valor": 410.37,
+      "pagamento": "2026OB0019693",
+      "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-17T01:00:12.168Z"
+  "sincronizado_em": "2026-12-18T01:00:17.570Z"
 }
