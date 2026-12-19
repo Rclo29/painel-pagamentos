@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -20685,6 +20685,24 @@
       "categoria": "FORNECIMENTO DE BENS"
     },
     {
+      "data": "2026-12-10",
+      "orgao": "SEDUC",
+      "credor": "VINT_GLOBAL TECNOLOGIA LTDA",
+      "empenho": "2026NE0008135",
+      "valor": 1059784.31,
+      "pagamento": "2026OB0334393",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-10",
+      "orgao": "SEDUC",
+      "credor": "VINT_GLOBAL TECNOLOGIA LTDA",
+      "empenho": "2026NE0008135",
+      "valor": 1059784.31,
+      "pagamento": "2026OB0334395",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
       "data": "2026-12-11",
       "orgao": "SEDUC",
       "credor": "ALESSANDRO FERREIRA GARCIA",
@@ -21123,24 +21141,6 @@
       "empenho": "2026NE0006710",
       "valor": 6276.67,
       "pagamento": "2026OB0019622",
-      "categoria": "FORNECIMENTO DE BENS"
-    },
-    {
-      "data": "2026-12-16",
-      "orgao": "SEDUC",
-      "credor": "ELIANE EVANGELISTA MIGUEL",
-      "empenho": "2026NE0006486",
-      "valor": 14186.51,
-      "pagamento": "2026OB0019623",
-      "categoria": "FORNECIMENTO DE BENS"
-    },
-    {
-      "data": "2026-12-16",
-      "orgao": "SEDUC",
-      "credor": "ZENILDA MARTINS FERREIRA",
-      "empenho": "2026NE0007172",
-      "valor": 6665.56,
-      "pagamento": "2026OB0019624",
       "categoria": "FORNECIMENTO DE BENS"
     },
     {
@@ -21826,7 +21826,25 @@
       "valor": 410.37,
       "pagamento": "2026OB0019693",
       "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-18",
+      "orgao": "SEDUC",
+      "credor": "VIA DIRETA TELECOMUNICACOES VIA SATELITE E INTERNET LTDA",
+      "empenho": "2026NE0003019",
+      "valor": 2294224.8,
+      "pagamento": "2026OB0019703",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-18",
+      "orgao": "SEDUC",
+      "credor": "VIA DIRETA TELECOMUNICACOES VIA SATELITE E INTERNET LTDA",
+      "empenho": "2026NE0003019",
+      "valor": 395556,
+      "pagamento": "2026OB0019704",
+      "categoria": "PRESTAÇÃO DE SERVIÇOS"
     }
   ],
-  "sincronizado_em": "2026-12-18T01:00:17.570Z"
+  "sincronizado_em": "2026-12-19T01:04:26.375Z"
 }
