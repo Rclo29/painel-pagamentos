@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20",
+  "atualizado_em": "2026-12-21",
   "fonte": "Relatórios validados SEMED e SEDUC",
   "pagamentos": [
     {
@@ -21844,7 +21844,1006 @@
       "valor": 395556,
       "pagamento": "2026OB0019704",
       "categoria": "PRESTAÇÃO DE SERVIÇOS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOC DOS AGOSTINIANOS RECOLETOS DO NORTE DO BRASI",
+      "empenho": "2026NE0004731",
+      "valor": 25141.98,
+      "pagamento": "2026OB0019717",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE LABREA",
+      "empenho": "2026NE0005683",
+      "valor": 27747.66,
+      "pagamento": "2026OB0019718",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DO ALTO SOLIMOES",
+      "empenho": "2026NE0004564",
+      "valor": 20056.52,
+      "pagamento": "2026OB0019719",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE COARI",
+      "empenho": "2026NE0002144",
+      "valor": 17698.72,
+      "pagamento": "2026OB0019720",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE HUMAITA",
+      "empenho": "2026NE0001179",
+      "valor": 17275.17,
+      "pagamento": "2026OB0019721",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE HUMAITA",
+      "empenho": "2026NE0001179",
+      "valor": 17275.17,
+      "pagamento": "2026OB0019722",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DE HUMAITA",
+      "empenho": "2026NE0001179",
+      "valor": 17275.17,
+      "pagamento": "2026OB0019723",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0005960",
+      "valor": 38080,
+      "pagamento": "2026OB0019724",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE TEFE",
+      "empenho": "2026NE0000695",
+      "valor": 12192.3,
+      "pagamento": "2026OB0019726",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE TEFE",
+      "empenho": "2026NE0000695",
+      "valor": 12192.3,
+      "pagamento": "2026OB0019727",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "PRELAZIA DE TEFE",
+      "empenho": "2026NE0002212",
+      "valor": 23549,
+      "pagamento": "2026OB0019728",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0004570",
+      "valor": 38080,
+      "pagamento": "2026OB0019729",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0005960",
+      "valor": 38080,
+      "pagamento": "2026OB0019731",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "RAMOS EMPREENDIMENTOS IMOBILIÁRIOS LTDA-ME",
+      "empenho": "2026NE0004570",
+      "valor": 38080,
+      "pagamento": "2026OB0019733",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "SOCIEDADE MERIDIONAL DE EDUCACAO SOME",
+      "empenho": "2026NE0004937",
+      "valor": 33814.48,
+      "pagamento": "2026OB0019735",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "SOCIEDADE MERIDIONAL DE EDUCACAO SOME",
+      "empenho": "2026NE0004937",
+      "valor": 33814.48,
+      "pagamento": "2026OB0019736",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0000653",
+      "valor": 62458.48,
+      "pagamento": "2026OB0019737",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0006325",
+      "valor": 21088.25,
+      "pagamento": "2026OB0019739",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0006325",
+      "valor": 21088.25,
+      "pagamento": "2026OB0019740",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0006325",
+      "valor": 21088.25,
+      "pagamento": "2026OB0019741",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0004468",
+      "valor": 21088.25,
+      "pagamento": "2026OB0019742",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOC DOS AGOSTINIANOS RECOLETOS DO NORTE DO BRASI",
+      "empenho": "2026NE0004731",
+      "valor": 25141.98,
+      "pagamento": "2026OB0019743",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0006325",
+      "valor": 21088.25,
+      "pagamento": "2026OB0019744",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DIOCESE DO ALTO SOLIMOES",
+      "empenho": "2026NE0004564",
+      "valor": 20056.52,
+      "pagamento": "2026OB0019745",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CONGREGACAO DE SANTA DOROTEIA DO BRASIL",
+      "empenho": "2026NE0004468",
+      "valor": 21088.25,
+      "pagamento": "2026OB0019746",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "INLOC ADMINISTRACAO DE IMOVEIS LTDA",
+      "empenho": "2026NE0001918",
+      "valor": 123760,
+      "pagamento": "2026OB0019751",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MARIA DA CONCEICAO RIBEIRO LINS DA SILVA",
+      "empenho": "2026NE0000164",
+      "valor": 7295.05,
+      "pagamento": "2026OB0019753",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MARIA DA CONCEICAO RIBEIRO LINS DA SILVA",
+      "empenho": "2026NE0000164",
+      "valor": 7295.05,
+      "pagamento": "2026OB0019755",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MARIA DA CONCEICAO RIBEIRO LINS DA SILVA",
+      "empenho": "2026NE0000164",
+      "valor": 7295.05,
+      "pagamento": "2026OB0019757",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0000346",
+      "valor": 14039.81,
+      "pagamento": "2026OB0019771",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CENTRO EDUCACIONAL BARROS E FIGUEIREDO LTDA ME",
+      "empenho": "2026NE0000346",
+      "valor": 14040.81,
+      "pagamento": "2026OB0019776",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0008005",
+      "valor": 33591.11,
+      "pagamento": "2026OB0019777",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MABLUMA ADMINISTRADORA DE BENS E PARTICIPACOES LTDA",
+      "empenho": "2026NE0008003",
+      "valor": 28867.37,
+      "pagamento": "2026OB0019779",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "INLOC ADMINISTRACAO DE IMOVEIS LTDA",
+      "empenho": "2026NE0000712",
+      "valor": 147560,
+      "pagamento": "2026OB0019780",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COLEGIO AMAZONENSE CRISTO REDENTOR LTDA",
+      "empenho": "2026NE0004978",
+      "valor": 96152,
+      "pagamento": "2026OB0019782",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
+      "empenho": "2026NE0005688",
+      "valor": 142800,
+      "pagamento": "2026OB0019784",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "CRISTAL ADMINISTRACAO DE BENS E IMOVEIS LTDA",
+      "empenho": "2026NE0006249",
+      "valor": 160316.8,
+      "pagamento": "2026OB0019786",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "INLOC ADMINISTRACAO DE IMOVEIS LTDA",
+      "empenho": "2026NE0001918",
+      "valor": 123760,
+      "pagamento": "2026OB0019802",
+      "categoria": "LOCAÇÕES"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPASAM COOPERATIVA DO AGRONEGOCIO SUSTENTAVEL DO AMAZONAS",
+      "empenho": "2026NE0006518",
+      "valor": 15843.05,
+      "pagamento": "2026OB0019898",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPASAM COOPERATIVA DO AGRONEGOCIO SUSTENTAVEL DO AMAZONAS",
+      "empenho": "2026NE0006359",
+      "valor": 55629.53,
+      "pagamento": "2026OB0019899",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MARIA MARTA LANA SAMPAIO",
+      "empenho": "2026NE0007179",
+      "valor": 14472.69,
+      "pagamento": "2026OB0019900",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "LUCIMAR LELIS GONCALVES",
+      "empenho": "2026NE0006409",
+      "valor": 7380.87,
+      "pagamento": "2026OB0019901",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008101",
+      "valor": 680.48,
+      "pagamento": "2026OB0019902",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008102",
+      "valor": 425.3,
+      "pagamento": "2026OB0019903",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008103",
+      "valor": 3529.99,
+      "pagamento": "2026OB0019904",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008104",
+      "valor": 2296.62,
+      "pagamento": "2026OB0019905",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DA COMUNIDADE INDIGENA TICUNA BOM PASTOR DO MUNICIPIO DE AMATURA",
+      "empenho": "2026NE0006683",
+      "valor": 42223.14,
+      "pagamento": "2026OB0019906",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007201",
+      "valor": 689.82,
+      "pagamento": "2026OB0019907",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007202",
+      "valor": 404.32,
+      "pagamento": "2026OB0019908",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007203",
+      "valor": 49.58,
+      "pagamento": "2026OB0019909",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007204",
+      "valor": 1047.87,
+      "pagamento": "2026OB0019910",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007205",
+      "valor": 473.23,
+      "pagamento": "2026OB0019911",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0005345",
+      "valor": 6919.99,
+      "pagamento": "2026OB0019891",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008105",
+      "valor": 637.95,
+      "pagamento": "2026OB0019912",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008106",
+      "valor": 382.77,
+      "pagamento": "2026OB0019913",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008107",
+      "valor": 1105.78,
+      "pagamento": "2026OB0019914",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008108",
+      "valor": 680.48,
+      "pagamento": "2026OB0019915",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007246",
+      "valor": 1961.13,
+      "pagamento": "2026OB0019916",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008085",
+      "valor": 255.18,
+      "pagamento": "2026OB0019917",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007247",
+      "valor": 1044.77,
+      "pagamento": "2026OB0019918",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008086",
+      "valor": 170.12,
+      "pagamento": "2026OB0019919",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007248",
+      "valor": 2298.02,
+      "pagamento": "2026OB0019920",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008087",
+      "valor": 595.42,
+      "pagamento": "2026OB0019921",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007249",
+      "valor": 1195.89,
+      "pagamento": "2026OB0019922",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008088",
+      "valor": 340.24,
+      "pagamento": "2026OB0019923",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007250",
+      "valor": 3086.02,
+      "pagamento": "2026OB0019924",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA AGRICOLA INDIGENA NOVA ESPERANCA - COOINE",
+      "empenho": "2026NE0001672",
+      "valor": 129244.95,
+      "pagamento": "2026OB0019892",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007527",
+      "valor": 31757.88,
+      "pagamento": "2026OB0019925",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007211",
+      "valor": 1979.18,
+      "pagamento": "2026OB0019926",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007212",
+      "valor": 15421.53,
+      "pagamento": "2026OB0019927",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007213",
+      "valor": 9866.23,
+      "pagamento": "2026OB0019928",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007214",
+      "valor": 7178.33,
+      "pagamento": "2026OB0019929",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007215",
+      "valor": 4488.52,
+      "pagamento": "2026OB0019930",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0007519",
+      "valor": 4043.65,
+      "pagamento": "2026OB0019931",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPASAM COOPERATIVA DO AGRONEGOCIO SUSTENTAVEL DO AMAZONAS",
+      "empenho": "2026NE0006358",
+      "valor": 83685.73,
+      "pagamento": "2026OB0019893",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DERLI MATEUS MATUS",
+      "empenho": "2026NE0007178",
+      "valor": 4113.88,
+      "pagamento": "2026OB0019932",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "RAIMUNDO NONATO SILVA DE ARAUJO",
+      "empenho": "2026NE0007291",
+      "valor": 15290.99,
+      "pagamento": "2026OB0019933",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "RAIMUNDO NONATO SILVA DE ARAUJO",
+      "empenho": "2026NE0007292",
+      "valor": 9928.95,
+      "pagamento": "2026OB0019934",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS PRODUTORES RURAIS DO RIO AMAZONAS-ASPROAMA",
+      "empenho": "2026NE0005342",
+      "valor": 4785.66,
+      "pagamento": "2026OB0019935",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008114",
+      "valor": 336,
+      "pagamento": "2026OB0019936",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008113",
+      "valor": 504,
+      "pagamento": "2026OB0019937",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008115",
+      "valor": 1890,
+      "pagamento": "2026OB0019938",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008116",
+      "valor": 1260,
+      "pagamento": "2026OB0019939",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008109",
+      "valor": 510.36,
+      "pagamento": "2026OB0019940",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008110",
+      "valor": 297.71,
+      "pagamento": "2026OB0019941",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008111",
+      "valor": 2856,
+      "pagamento": "2026OB0019942",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008112",
+      "valor": 1890,
+      "pagamento": "2026OB0019943",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007241",
+      "valor": 2053.29,
+      "pagamento": "2026OB0019944",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007242",
+      "valor": 3910.77,
+      "pagamento": "2026OB0019945",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007243",
+      "valor": 2187.12,
+      "pagamento": "2026OB0019946",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007244",
+      "valor": 5882.56,
+      "pagamento": "2026OB0019947",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007245",
+      "valor": 3634.2,
+      "pagamento": "2026OB0019948",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008083",
+      "valor": 136830.4,
+      "pagamento": "2026OB0019894",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008084",
+      "valor": 91206.08,
+      "pagamento": "2026OB0019895",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008117",
+      "valor": 1974,
+      "pagamento": "2026OB0019949",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008118",
+      "valor": 1302,
+      "pagamento": "2026OB0019950",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008119",
+      "valor": 504,
+      "pagamento": "2026OB0019951",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "ASSOCIACAO DOS MORADORES E ENTORNO DA RESERVA DE DESENVOLVIMENTO SUSTENTAVEL PIAGACU PURUS",
+      "empenho": "2026NE0008120",
+      "valor": 336,
+      "pagamento": "2026OB0019952",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007184",
+      "valor": 71.06,
+      "pagamento": "2026OB0019953",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007186",
+      "valor": 35.53,
+      "pagamento": "2026OB0019954",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007187",
+      "valor": 92.67,
+      "pagamento": "2026OB0019955",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007188",
+      "valor": 30.89,
+      "pagamento": "2026OB0019956",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007189",
+      "valor": 531.64,
+      "pagamento": "2026OB0019957",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007262",
+      "valor": 1516.63,
+      "pagamento": "2026OB0019958",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007261",
+      "valor": 2147.43,
+      "pagamento": "2026OB0019959",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007263",
+      "valor": 542.8,
+      "pagamento": "2026OB0019960",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007264",
+      "valor": 2646.53,
+      "pagamento": "2026OB0019961",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "COOPERATIVA DOS PRODUTORES RURAIS DE BORBA-COOPBOR",
+      "empenho": "2026NE0007265",
+      "valor": 1615.2,
+      "pagamento": "2026OB0019962",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MARIA DIRLENE DA SILVA MELGUEIRO",
+      "empenho": "2026NE0004686",
+      "valor": 3734.13,
+      "pagamento": "2026OB0019963",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "MARIA DIRLENE DA SILVA MELGUEIRO",
+      "empenho": "2026NE0004687",
+      "valor": 2315.48,
+      "pagamento": "2026OB0019964",
+      "categoria": "FORNECIMENTO DE BENS"
+    },
+    {
+      "data": "2026-12-21",
+      "orgao": "SEDUC",
+      "credor": "DACIANE RAMOS MARIANO",
+      "empenho": "2026NE0006022",
+      "valor": 2333.48,
+      "pagamento": "2026OB0019965",
+      "categoria": "FORNECIMENTO DE BENS"
     }
   ],
-  "sincronizado_em": "2026-12-21T01:05:29.404Z"
+  "sincronizado_em": "2026-12-22T01:03:32.452Z"
 }
